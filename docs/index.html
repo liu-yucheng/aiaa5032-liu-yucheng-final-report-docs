@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Overview | Coder subagent report</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="docs.css" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("paperloop-lang");
+          if (saved === "zh") document.documentElement.dataset.lang = "zh";
+        } catch (error) {
+          void error;
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-title" href="index.html">🧱 <span lang="en">The Coder subagent of PaperLoop</span><span lang="zh">PaperLoop 的 Coder 子智能体</span></a>
+        <nav class="toolbar" aria-label="Page navigation">
+          <a href="index.html" aria-current="page">🏠 <span lang="en">Overview</span><span lang="zh">概览</span></a>
+          <a href="module.html">🧩 <span lang="en">Module</span><span lang="zh">模块</span></a>
+          <a href="readings.html">🔢 <span lang="en">Readings</span><span lang="zh">读数</span></a>
+          <a href="changelog.html">🗓️ <span lang="en">Changelogs</span><span lang="zh">更新日志</span></a>
+          <button class="lang-toggle" type="button" data-lang-toggle title="Language · 语言">
+            <span lang="en">中文</span><span lang="zh">English</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main class="page">
+      <p class="eyebrow"><span lang="en">AIAA5032 · Individual final report · 20833477</span><span lang="zh">AIAA5032 · 个人结题报告 · 20833477</span></p>
+      <h1>🏠 <span lang="en">Overview</span><span lang="zh">概览</span></h1>
+
+      <section lang="en">
+        <p class="lede">
+          📌 An agent that reproduces a paper must write code that another person can inspect, run, and grade. This
+          report documents the subagent that owns that code.
+        </p>
+
+        <h2 id="what">🎯 What this report is</h2>
+        <ul>
+          <li>🧱 <span class="term">My part</span> — the Coder of PaperLoop, three of the eight stages.
+            <ul>
+              <li>🚧 <span class="term">Stages</span> — reproduction code, exploration code, and innovation code.</li>
+              <li>🧾 <span class="term">Contract</span> — one task contract, one artefact contract, and four measured aspects.</li>
+              <li>📉 <span class="term">Measurement</span> — the aspect that this module owns inside the level-one loss.</li>
+            </ul>
+          </li>
+          <li>📄 <span class="term">This report</span> — 4 pages of main content plus 8 pages of appendices.
+            <ul>
+              <li>🎯 <span class="term">Claim</span> — the artefact term falls to zero at the seed configuration and rises to
+                0.250 afterwards, because the task set shrank and not because the code got better.</li>
+              <li>🔍 <span class="term">Honest part</span> — the innovation arm loses to its control by 1.8 % and 5.9 %, and the
+                report records the negative result.</li>
+            </ul>
+          </li>
+          <li>🧪 <span class="term">Evidence</span> — six recorded passes over four papers.
+            <ul>
+              <li>🔁 <span class="term">Reproducible</span> — every number comes from <code>levels.json</code> or a run record.</li>
+              <li>🧮 <span class="term">Checkable</span> — Appendix A prints the code and Appendix K the arithmetic.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2 id="where">🧭 Where to read</h2>
+        <ul>
+          <li>🧩 <a href="module.html">Module</a> — the three tasks, the four aspects, and the interface contract.</li>
+          <li>🔢 <a href="readings.html">Readings</a> — the six passes and the four defects.</li>
+          <li>🗓️ <a href="changelog.html">Changelogs</a> — the repository history.</li>
+        </ul>
+
+        <h2 id="sources">🔌 Sources</h2>
+        <ul>
+          <li>🔌 <a href="https://github.com/liu-yucheng/aiaa5032-paperloop">Plugin</a> — the harness that runs the module.</li>
+          <li>🗃️ <a href="https://github.com/liu-yucheng/aiaa5032-paperloop-dataset">Dataset</a> — the papers, the rubrics, and the six passes.</li>
+          <li>🧑‍🎓 <span class="term">Author</span> — LIU Yucheng, student ID 20833477.</li>
+        </ul>
+      </section>
+
+      <section lang="zh">
+        <p class="lede">📌 复现论文的智能体必须写出别人能检查、能运行、能评分的代码。本报告记录负责这部分代码的子智能体。</p>
+        <h2>🎯 本报告是什么</h2>
+        <ul>
+          <li>🧱 <span class="term">我的部分</span> —— PaperLoop 的 Coder，八个阶段中的三个。
+            <ul>
+              <li>🚧 <span class="term">阶段</span> —— 复现代码、探索代码、创新代码。</li>
+              <li>🧾 <span class="term">契约</span> —— 一份任务契约、一份产物契约、四个测量方面。</li>
+            </ul>
+          </li>
+          <li>📄 <span class="term">本报告</span> —— 正文 4 页，附录 8 页。</li>
+          <li>🧪 <span class="term">证据</span> —— 四篇论文、六次记录在案的运行。</li>
+        </ul>
+      </section>
+    </main>
+    <script src="lang.js"></script>
+  </body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Readings | Coder subagent report</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="docs.css" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("paperloop-lang");
+          if (saved === "zh") document.documentElement.dataset.lang = "zh";
+        } catch (error) {
+          void error;
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-title" href="index.html">🧱 <span lang="en">The Coder subagent of PaperLoop</span><span lang="zh">PaperLoop 的 Coder 子智能体</span></a>
+        <nav class="toolbar" aria-label="Page navigation">
+          <a href="index.html">🏠 <span lang="en">Overview</span><span lang="zh">概览</span></a>
+          <a href="module.html">🧩 <span lang="en">Module</span><span lang="zh">模块</span></a>
+          <a href="readings.html" aria-current="page">🔢 <span lang="en">Readings</span><span lang="zh">读数</span></a>
+          <a href="changelog.html">🗓️ <span lang="en">Changelogs</span><span lang="zh">更新日志</span></a>
+          <button class="lang-toggle" type="button" data-lang-toggle title="Language · 语言">
+            <span lang="en">中文</span><span lang="zh">English</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main class="page">
+      <p class="eyebrow"><span lang="en">Recorded readings</span><span lang="zh">记录读数</span></p>
+      <h1>🔢 <span lang="en">Readings</span><span lang="zh">读数</span></h1>
+
+      <section lang="en">
+        <p class="lede">📌 Six passes, one matched contract, four defects, and five limits.</p>
+
+        <h2 id="passes">🧪 The six passes</h2>
+        <ul>
+          <li>🧷 <span class="term">Scope</span> — four papers, two test papers, two configurations.
+            <ul>
+              <li>🅿️ PINNs and SNPSE ran at the seed configuration and again at version two.</li>
+              <li>🅿️ TimeVAE and TreeGNN ran once each and produced the two backward passes.</li>
+            </ul>
+          </li>
+          <li>✅ <span class="term">The one match</span> — the seed PINNs pass, where all four aspects reach one.
+            <ul>
+              <li>🏃 Two reproduction runs, one exploration run, two innovation runs.</li>
+              <li>📚 79 library files and 388 KB; 🖥️ 36 pages and 7.4 MB.</li>
+            </ul>
+          </li>
+          <li>⚠️ <span class="term">The five misses</span> — every other pass scores 0.667 on three aspects.
+            <ul>
+              <li>🔍 Cause: the exploration task produced no run record, in five of six passes.</li>
+              <li>📉 Effect: the artefact term is 0.250, which is a quarter of the Coder's level-two loss.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2 id="defects">🐞 The four defects</h2>
+        <ul>
+          <li>1️⃣ <span class="term">A skipped task scores zero</span> — the denominator is fixed at three.
+            <ul>
+              <li>🔧 Fix: a manifest field that declares the expected task set.</li>
+            </ul>
+          </li>
+          <li>2️⃣ <span class="term">The metric key can drift</span> — a number is compared and its name is not.
+            <ul>
+              <li>🔧 Fix: name the key in the manifest before the run, and quote the same key in the table.</li>
+            </ul>
+          </li>
+          <li>3️⃣ <span class="term">The figure aspect ignores one task</span> — it reads two asset indexes and the module owns three tasks.
+            <ul>
+              <li>🔧 Fix: read the three indexes, or state the exclusion in the contract.</li>
+            </ul>
+          </li>
+          <li>4️⃣ <span class="term">One weight per aspect, not per stage</span> — a missing stage costs a quarter.
+            <ul>
+              <li>🔧 Fix: a stage weight plus a floor on the count of tasks.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2 id="limits">🚧 The five limits</h2>
+        <ul>
+          <li>1️⃣ One run per configuration, so a run effect cannot be separated from a configuration effect.</li>
+          <li>2️⃣ Two papers per version, so a paper effect cannot be separated from a version effect.</li>
+          <li>3️⃣ No human baseline, so the 76-fold clock gap is against an estimate.</li>
+          <li>4️⃣ The loss is a mean, so breadth beats depth.</li>
+          <li>5️⃣ No correctness reading, so a wrong number scores like a right one.</li>
+        </ul>
+
+        <h2 id="numbers">📐 Four numbers to remember</h2>
+        <ul>
+          <li>0.000 — the artifact term of the seed PINNs pass.</li>
+          <li>0.250 — the artifact term of the five later passes.</li>
+          <li>0.901 → 0.405 — the Coder's level-two loss on the PINNs paper across two shots.</li>
+          <li>−0.553 and +0.058 — the two terms of that change, in the waterfall of Appendix K.</li>
+        </ul>
+      </section>
+
+      <section lang="zh">
+        <p class="lede">📌 六次运行、一次契约匹配、四个缺陷、五条限制。</p>
+        <h2>🧪 六次运行</h2>
+        <ul>
+          <li>✅ <span class="term">唯一匹配</span> —— 种子配置的 PINNs 运行，四个方面都达到 1。</li>
+          <li>⚠️ <span class="term">其余五次</span> —— 三个方面为 0.667，产物项为 0.250。</li>
+        </ul>
+        <h2>🐞 四个缺陷</h2>
+        <ul>
+          <li>固定分母、指标名漂移、图像方面漏读一个任务、按方面而非按阶段加权。</li>
+        </ul>
+      </section>
+    </main>
+    <script src="lang.js"></script>
+  </body>
+</html>
