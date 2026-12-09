@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Module | Coder subagent report</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="docs.css" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("paperloop-lang");
+          if (saved === "zh") document.documentElement.dataset.lang = "zh";
+        } catch (error) {
+          void error;
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-title" href="index.html">🧱 <span lang="en">The Coder subagent of PaperLoop</span><span lang="zh">PaperLoop 的 Coder 子智能体</span></a>
+        <nav class="toolbar" aria-label="Page navigation">
+          <a href="index.html">🏠 <span lang="en">Overview</span><span lang="zh">概览</span></a>
+          <a href="module.html" aria-current="page">🧩 <span lang="en">Module</span><span lang="zh">模块</span></a>
+          <a href="readings.html">🔢 <span lang="en">Readings</span><span lang="zh">读数</span></a>
+          <a href="changelog.html">🗓️ <span lang="en">Changelogs</span><span lang="zh">更新日志</span></a>
+          <button class="lang-toggle" type="button" data-lang-toggle title="Language · 语言">
+            <span lang="en">中文</span><span lang="zh">English</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main class="page">
+      <p class="eyebrow"><span lang="en">Contract and interfaces</span><span lang="zh">契约与接口</span></p>
+      <h1>🧩 <span lang="en">Module</span><span lang="zh">模块</span></h1>
+
+      <section lang="en">
+        <p class="lede">📌 Three tasks, four aspects, one measurement function, and eleven tools around it.</p>
+
+        <h2 id="tasks">🚧 The three tasks</h2>
+        <ul>
+          <li>🔁 <span class="term">Reproduction code</span> — rebuild the paper method in a reusable library.
+            <ul>
+              <li>📂 Layout: <code>code/source/&lt;package&gt;/</code>, <code>inputs/</code>, <code>outputs/</code>, <code>docs/</code>.</li>
+              <li>🧾 Entry script: three scale flags and nothing else.</li>
+              <li>📝 Two recorded minimal runs with exit codes in <code>run_manifest.json</code>.</li>
+            </ul>
+          </li>
+          <li>🔍 <span class="term">Exploration code</span> — one candidate arm per direction that the Researcher selected.
+            <ul>
+              <li>📄 One minimal-scale record with a non-empty <code>exploration_direction</code> field.</li>
+              <li>🧭 The direction is written before the arm runs.</li>
+            </ul>
+          </li>
+          <li>💡 <span class="term">Innovation code</span> — a control arm and one or more treatment arms on one metric.
+            <ul>
+              <li>📊 One metric, one seed, one step budget, so the arm is the only thing that changes.</li>
+              <li>🚫 The task may not edit the reproduction tree, so the control baseline cannot drift.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2 id="aspects">📉 The four aspects</h2>
+        <ul>
+          <li>🏃 <span class="term">runs</span> — recorded runs against the expected count of two, one, and two.
+            <ul>
+              <li>🧮 <code>reach(n, t) = min(1, n/t)</code>, so a missing run scores zero and never a negative.</li>
+            </ul>
+          </li>
+          <li>📚 <span class="term">library</span> — source files under <code>source/</code>, averaged over the three tasks.
+            <ul>
+              <li>📏 One file must hold 1,500 bytes or more, so a stub does not count.</li>
+            </ul>
+          </li>
+          <li>🖥️ <span class="term">docs</span> — the documentation site, averaged over the three tasks.
+            <ul>
+              <li>📏 One page must hold 2,000 bytes or more, and a task without <code>index.html</code> scores zero.</li>
+            </ul>
+          </li>
+          <li>🖼️ <span class="term">figures</span> — the drawn assets of the two report tasks.
+            <ul>
+              <li>📏 Each asset must hold more than 64 bytes and must appear in the asset index.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2 id="interfaces">🔌 The interface contract</h2>
+        <ul>
+          <li>🧾 <span class="term">run_manifest.json</span> — the stage, the layout, the runs, the metric, and the notes.
+            <ul>
+              <li>📂 Written by the Coder, read by the Evaluator.</li>
+            </ul>
+          </li>
+          <li>📊 <span class="term">metrics.json</span> — the primary metric, its value, the seed, the steps, and the definition.
+          </li>
+          <li>📄 <span class="term">summary.json</span> — the profile, the device, the seconds, and the library version.</li>
+          <li>📉 <span class="term">levels.json</span> — the twenty aspects and the level-two losses.
+            <ul>
+              <li>📂 Written by the harness, read by the Evolver.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2 id="article">🧾 The artefact term and the reported fall</h2>
+        <ul>
+          <li>⚖️ <span class="term">Definition</span> — the mean of the four aspect losses inside the Coder.
+          </li>
+          <li>📉 <span class="term">Trajectory</span> — 0.000 at the seed, then 0.250 in the five later passes.</li>
+          <li>🔍 <span class="term">Cause</span> — the exploration task produced no run record after the first pass, so three
+            aspects fell from one to 0.667.</li>
+          <li>⚠️ <span class="term">Trap</span> — a reader who reads only the composite number takes the fall as evidence that
+            the code improved.</li>
+        </ul>
+      </section>
+
+      <section lang="zh">
+        <p class="lede">📌 三个任务、四个测量方面、一个测量函数，以及围绕它的十一个工具。</p>
+        <h2>🚧 三个任务</h2>
+        <ul>
+          <li>🔁 <span class="term">复现代码</span> —— 用可复用库重建论文方法，两次记录在案的最小规模运行。</li>
+          <li>🔍 <span class="term">探索代码</span> —— 针对 Researcher 选定的方向写一个候选方案。</li>
+          <li>💡 <span class="term">创新代码</span> —— 一个对照臂与一个或多个处理臂，同一指标、同一种子。</li>
+        </ul>
+        <h2>📉 四个方面</h2>
+        <ul>
+          <li>🏃 runs、📚 library、🖥️ docs、🖼️ figures；每项都有下限，占位文件不计分。</li>
+        </ul>
+      </section>
+    </main>
+    <script src="lang.js"></script>
+  </body>
+</html>
