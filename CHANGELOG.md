@@ -5,6 +5,11 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.2.2
+
+- 🧾 `.gitignore` aligned with the report repositories.
+  - 🙈 LaTeX auxiliary files and review artifacts stay ignored; nothing else changed in the site.
+
 ## 🟢 v0.2.1
 
 - ➕ Mirrored the individual report site at its released state.
