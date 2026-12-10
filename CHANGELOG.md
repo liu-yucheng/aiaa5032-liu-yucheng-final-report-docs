@@ -1,0 +1,21 @@
+# Changelog
+
+- 📦 **Versioning**: semantic versioning on the `main` branch; each tag names a released documentation site.
+  - 🧾 **Scope**: this file records what changed in the published site, not in the report source.
+  - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
+    (`aiaa5032-liu-yucheng-final-report`).
+
+## 🟢 v0.2.1
+
+- ➕ Mirrored the individual report site at its released state.
+  - 🖼️ The site cites nine appendix pages, the twenty figures, and the contribution ranking appendix.
+- 🏷️ Tag set aligned with the source repository: v0.2.0 and v0.2.1 both name this site, because the
+  site tracks the released report and not an intermediate draft.
+
+## 🟢 v0.2.0
+
+- ➕ Same site as v0.2.1; the tag exists so that the tag sets of the two repositories match.
+
+## 🟡 v0.1.0
+
+- 🎉 First release: the overview, module, readings, and changelog pages.
