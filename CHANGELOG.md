@@ -5,6 +5,13 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.6.4
+
+- 🔖 Tag alignment with the individual report repository at v0.6.4.
+  - 📐 The report keeps four pages of main content and gains a full conclusion: the six-pass result, the
+    losses of the PINNs pass, the three defects, and the next version.
+  - 🧾 No site page changed, because the module description, the readings, and the page counts still hold.
+
 ## 🟢 v0.6.3
 
 - 🔖 Tag alignment with the individual report repository at v0.6.3.
