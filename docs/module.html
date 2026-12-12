@@ -103,6 +103,20 @@
           </li>
         </ul>
 
+        <h2 id="repairs">🛠️ The three repairs in release 0.25.0</h2>
+        <ul>
+          <li>🗒️ <span class="term">The declared task set</span> — the pass writes <code>task-set.json</code> before a
+            file appears, and <code>code_runs</code> scores the declared tasks only, then names each task it left
+            unscored.</li>
+          <li>🔑 <span class="term">The named metric key</span> — a task enters <code>code_runs</code> only when the record
+            carries <code>metric_key</code>, a page cites the same key, and the digits agree; a number with no name
+            pairs with nothing.</li>
+          <li>🖼️ <span class="term">The third asset index</span> — <code>code_figures</code> reads the exploration index as
+            well, so a figure that the exploration round drew earns credit and a task that drew nothing is named.</li>
+          <li>🧪 <span class="term">Coverage</span> — four contract tests join the suite, one per repair, and the suite holds
+            194 tests; the fourth defect, one weight per aspect rather than per stage, stays open.</li>
+        </ul>
+
         <h2 id="article">🧾 The artefact term and the reported fall</h2>
         <ul>
           <li>⚖️ <span class="term">Definition</span> — the mean of the four aspect losses inside the Coder.
@@ -127,6 +141,17 @@
         <ul>
           <li>🏃 runs、📚 library、🖥️ docs、🖼️ figures；每项都有下限，占位文件不计分。</li>
         </ul>
+        <h2>🛠️ 0.25.0 版里的三处修复</h2>
+        <ul>
+          <li>🗒️ <span class="term">声明的任务集</span> —— 运行开始前写出 <code>task-set.json</code>，
+            <code>code_runs</code> 只按声明的任务计分，并逐一列出被跳过的任务。</li>
+          <li>🔑 <span class="term">命名的指标键</span> — 记录里有 <code>metric_key</code>、页面引用同名键、数值一致，
+            这项任务才计分；只有数没有名的结果不与任何记录配对。</li>
+          <li>🖼️ <span class="term">第三个资产索引</span> —— <code>code_figures</code> 同时读探索索引，
+            一张图都没画的任务会被点名，而不是被平均掉。</li>
+          <li>🧪 <span class="term">覆盖面</span> —— 每处修复各配一个契约测试，测试总数 194；第四个缺陷仍未关闭。</li>
+        </ul>
+
       </section>
     </main>
     <script src="lang.js"></script>

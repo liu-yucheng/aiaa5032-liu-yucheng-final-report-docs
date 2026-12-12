@@ -5,6 +5,15 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.8.1
+
+- 🛠️ **The site states the repairs**: the module page gained a section on the three fixes in plugin release
+  0.25.0, and the readings page states which defects are closed and which stays open.
+  - 🗒️ The declared task set, the named metric key, and the third asset index, each with a contract test.
+  - ⏳ The stage weight needs a schema change, so it stays open.
+  - 🧾 The six recorded passes keep their numbers, because a repair changes what a future pass scores.
+- 🔖 Tag alignment with the individual report repository at v0.8.1.
+
 ## 🟢 v0.8.0
 
 - 🔖 Tag alignment with the individual report repository at v0.8.0.
