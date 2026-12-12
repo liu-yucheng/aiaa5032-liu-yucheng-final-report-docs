@@ -5,6 +5,20 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.6.2
+
+- 🧾 Tag alignment with the individual report repository at v0.6.2.
+  - 📐 The report body now ends on page four, so the stated length of four pages of main content and
+    ten of references and appendices holds without a spill onto page five.
+  - 🔢 Every page of the report prints a centred page number, including page one.
+  - 📄 No site page changed, because the module description, the readings, and the page counts that this
+    site states still hold after the patch.
+
+## 🟢 v0.6.1
+
+- 🔖 Tag alignment with the individual report repository at v0.6.1.
+  - 📄 No site page changed in v0.6.1, because the patch only fitted one table to the page column.
+
 ## 🟢 v0.6.0
 
 - 🧾 The reports source is now v0.6.0, and this documentation copy follows it.
