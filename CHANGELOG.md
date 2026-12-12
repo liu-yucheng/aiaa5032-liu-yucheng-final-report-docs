@@ -5,6 +5,13 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.6.3
+
+- 🔖 Tag alignment with the individual report repository at v0.6.3.
+  - 📄 The submission copy that the repository root carries is now the compiled report of the current
+    source, and the repository tracks it.
+  - 🧾 No site page changed, because the module description, the readings, and the page counts still hold.
+
 ## 🟢 v0.6.2
 
 - 🧾 Tag alignment with the individual report repository at v0.6.2.
