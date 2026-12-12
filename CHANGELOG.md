@@ -5,6 +5,14 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.8.0
+
+- 🔖 Tag alignment with the individual report repository at v0.8.0.
+  - 🧰 **The repair is in the report**: Appendix K states how release 0.25.0 of the plugin closes the
+    three Coder defects, and Table XII names the file and the effect of each repair.
+  - 📄 The report holds 15 pages: 4 of main content, and 11 of references and appendices.
+  - 🧾 No site page changed, because the module description, the readings, and the counts still hold.
+
 ## 🟢 v0.7.0
 
 - 🔖 Tag alignment with the individual report repository at v0.7.0.
