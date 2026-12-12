@@ -5,6 +5,15 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.6.0
+
+- 🧾 The reports source is now v0.6.0, and this documentation copy follows it.
+  - 🔖 The report answers RQ1 and RQ2 in Section I-B, and the PDF no longer prints the broken macro text
+    that v0.5.0 carried.
+  - 🏅 The contribution appendix states the course rule and the basis of the ranking.
+  - 🤖 A new appendix records the AI usage across the project.
+  - 📐 Length: 4 pages of main content and 10 of references and appendices.
+
 ## 🟢 v0.5.0
 
 - 🧬 The readings page gained the three experiment families.
