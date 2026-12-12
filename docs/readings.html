@@ -61,6 +61,26 @@
           </li>
         </ul>
 
+        <h2 id="families">🧬 The three experiment families</h2>
+        <ul>
+          <li>🅰️ <span class="term">few-shot 1</span> — six passes, two backward passes.
+            <ul>
+              <li>📉 PINNs 0.9064 to 0.4115 and SNPSE 0.8458 to 0.3916, so 54.6 % and 53.7 %.</li>
+            </ul>
+          </li>
+          <li>🅱️ <span class="term">longer-training 1</span> — sixteen passes over twelve papers, eight shots.
+            <ul>
+              <li>📉 PINNs 0.9066 to 0.3163 and SNPSE 0.8280 to 0.3099, so 65.1 % and 62.6 %.</li>
+              <li>🔧 The Coder term falls from 0.405 to 0.201 while the aspects stay at 0.667.</li>
+            </ul>
+          </li>
+          <li>🅾️ <span class="term">baseline 4</span> — the plugin switched off.
+            <ul>
+              <li>📂 45 and 33 Python files, one page each, and no run manifest, aspect record, or loss.</li>
+            </ul>
+          </li>
+        </ul>
+
         <h2 id="defects">🐞 The four defects</h2>
         <ul>
           <li>1️⃣ <span class="term">A skipped task scores zero</span> — the denominator is fixed at three.

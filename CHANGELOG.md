@@ -5,6 +5,15 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.5.0
+
+- 🧬 The readings page gained the three experiment families.
+  - 📈 A new section lists the few-shot run, the eight-shot longer run, and the baseline runs, with the
+    two test-paper losses of each.
+  - 🧾 The overview states the new length, four pages of main content and ten of references and
+    appendices, and the site title names the reusable-code-libraries reading of the module.
+  - 🗓️ The changelog page records v0.5.0 for both repositories.
+
 ## 🟢 v0.3.3
 
 - 🔖 Tag alignment with the individual report repository at v0.3.3.
