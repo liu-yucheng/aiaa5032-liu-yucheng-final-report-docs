@@ -5,6 +5,15 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.7.0
+
+- 🔖 Tag alignment with the individual report repository at v0.7.0.
+  - 🧭 **Two style guides now sit behind the artifacts**: `code-styles.md` and
+    `natural-language-styles.md` govern the names, the docstrings, the line limit, and the sentence layout
+    that make the library and the site readable.
+  - 🧾 **Appendix H of the report** states the rules as a table, with the failure that each one prevents.
+  - 📐 The report keeps four pages of main content and ten pages of references and appendices.
+
 ## 🟢 v0.6.4
 
 - 🔖 Tag alignment with the individual report repository at v0.6.4.
