@@ -5,6 +5,17 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.9.2
+
+- 🖼️ **The site states what readable code looks like**: the module page gained a section on the four rules of
+  Appendix A, and states what one screen cannot prove.
+  - 🧾 One screen, one term for one concept, a docstring on every unit, and an index a reader can walk.
+  - 📉 The coverage of the whole tree is the score of the readings page, not the impression of a screen.
+- 📚 **The appendices are ten sections**: the clock, the readings, the workspace, the defects, and the scales
+  each share one section with a neighbour, and every appendix keeps at least one table or figure.
+- 📏 **The report holds `\small` appendices**: 14 pages, 4 of main content and 10 of references and appendices.
+- 🔖 Tag alignment with the individual report repository at v0.9.2.
+
 ## 🟢 v0.8.1
 
 - 🛠️ **The site states the repairs**: the module page gained a section on the three fixes in plugin release
