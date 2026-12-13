@@ -5,6 +5,11 @@
   - 🏷️ **Tag rule**: the tags of this repository match the tags of the source repository
     (`aiaa5032-liu-yucheng-final-report`).
 
+## 🟢 v0.9.3
+
+- 🔖 Tag alignment with the individual report repository at v0.9.3: the example appendix speaks of one
+  screen, and the site already describes that one screen.
+
 ## 🟢 v0.9.2
 
 - 🖼️ **The site states what readable code looks like**: the module page gained a section on the four rules of
